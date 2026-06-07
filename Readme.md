@@ -104,7 +104,7 @@ To verify the mathematical accuracy of the DSP math, the pipeline outputs the pr
 
 
 
-!\[DSP Filter Results](assets/output\_graph.png)
+\[DSP Filter Results](assets/output\_graph.png)
 
 
 
